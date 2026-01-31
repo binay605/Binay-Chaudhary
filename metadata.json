@@ -1,0 +1,7 @@
+{
+  "name": "ZenHub: 100+ Anti-Stress Experiences",
+  "description": "A collection of tactile, visual, and auditory experiences designed to melt away stress through interactive play and generative Zen wisdom.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
